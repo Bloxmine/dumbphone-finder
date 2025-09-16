@@ -8,136 +8,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
-    <style>
-        .drawing-filter {
-            filter: contrast(1.5);
-            border: 2px solid #222;
-            box-shadow: 2px 2px 0 #222;
-            border-radius: 8px;
-            transform: scale(1);
-            transition: transform 0.2s;
-
-        }
-        .drawing-filter:hover {
-            transform: scale(1.15);
-            transition: transform 0.2s;
-        }
-        body {
-            font-family: 'Special Elite', monospace;
-            background-color: #f0f0e0;
-            color: #1a1a1a;
-            /* a lot of weird syntax to embed a tiny SVG pattern as a background image: courtesy of https://www.svgbackgrounds.com */
-            background-image: url('data:image/svg+xml,%3Csvg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"%3E%3Cg fill="none" fill-rule="evenodd"%3E%3Cg fill="%239C92AC" fill-opacity="0.05"%3E%3Cpath d="M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');
-        }
-
-        .zine-box {
-            background-color: #ffffff;
-            border: 2px solid #1a1a1a;
-            box-shadow: 5px 5px 0px #1a1a1a;
-            padding: 1.5rem;
-            margin-bottom: 2rem;
-        }
-
-        .zine-header {
-            background-color: #1a1a1a;
-            color: #f0f0e0;
-            padding: 0.5rem 1rem;
-            display: inline-block;
-            font-size: 2.5rem;
-            border: 2px solid #1a1a1a;
-            transform: rotate(-2deg);
-            margin-bottom: 1rem;
-        }
-        
-        @media (max-width: 640px) {
-            .zine-header {
-                font-size: 1.8rem;
-            }
-        }
-
-        .highlight-tape {
-            background-color: #ffff00;
-            padding: 0.25rem 0.5rem;
-            transform: rotate(1deg);
-            display: inline-block;
-        }
-
-        input[type="range"] {
-            -webkit-appearance: none;
-            appearance: none;
-            width: 100%;
-            height: 8px;
-            background: #d3d3d3;
-            outline: none;
-            opacity: 0.9;
-            transition: opacity .2s;
-            border: 2px solid #1a1a1a;
-        }
-
-        input[type="range"]:hover {
-            opacity: 1;
-        }
-
-        input[type="range"]::-webkit-slider-thumb {
-            -webkit-appearance: none;
-            appearance: none;
-            width: 25px;
-            height: 25px;
-            background: #1a1a1a;
-            cursor: pointer;
-            border: 2px solid #f0f0e0;
-        }
-
-        input[type="range"]::-moz-range-thumb {
-            width: 25px;
-            height: 25px;
-            background: #1a1a1a;
-            cursor: pointer;
-            border: 2px solid #f0f0e0;
-        }
-        
-        .a-button {
-            background-color: #1a1a1a;
-            color: #f0f0e0;
-            border: 2px solid #1a1a1a;
-            padding: 0.75rem 1.5rem;
-            font-weight: bold;
-            text-transform: uppercase;
-            box-shadow: 3px 3px 0px #999;
-            transition: all 0.1s ease-in-out;
-        }
-        .a-button:hover, .a-button:focus {
-            background-color: #ffff00;
-            color: #1a1a1a;
-            box-shadow: 5px 5px 0px #1a1a1a;
-            transform: translate(-2px, -2px);
-        }
-        
-        .a-button.active {
-            background-color: #ff99cc;
-            color: #1a1a1a;
-            box-shadow: 3px 3px 0px #1a1a1a;
-        }
-
-        .a-input {
-            background-color: #f0f0e0;
-            border: 2px solid #1a1a1a;
-            padding: 0.5rem;
-            width: 100%;
-        }
-        .a-input:focus {
-            outline: none;
-            background-color: #ffffff;
-            border-color: #ffff00;
-            box-shadow: 2px 2px 0px #1a1a1a;
-        }
-
-    </style>
+    <link rel="stylesheet" href="css/main.css">
+    <script src="js/main.js" defer></script>
 </head>
 <body class="p-4 md:p-8">
 
     <div class="max-w-4xl mx-auto">
-
         <!-- header Section -->
         <header class="text-center mb-12">
             <h1 class="zine-header">DUMBPHONE UPRISING</h1>
@@ -145,12 +21,10 @@
                 Want to get rid of that glass rectangle? It's time to break free. Unplug. Resist. Reclaim your attention.
             </p>
         </header>
-
         <!-- the finder section -->
         <section id="finder" class="zine-box" style="transform: rotate(1deg);">
             <h2 class="text-2xl font-bold uppercase mb-4"><span class="highlight-tape">The Phone Finder</span></h2>
             <p class="mb-6">You're not a consumer, you're a person. Find a tool, not a trap. Move the sliders to match your needs. No algorithms, no tracking. Just you and the signal.</p>
-            
             <div class="space-y-6">
                 <!-- durability Slider -->
                 <div>
@@ -161,7 +35,6 @@
                         <span>Built like a Brick</span>
                     </div>
                 </div>
-
                 <!-- features Slider -->
                 <div>
                     <label for="features" class="block font-bold mb-2 flex justify-between"><span>FEATURES:</span> <span id="features-label">The Basics</span></label>
@@ -171,7 +44,6 @@
                         <span>Has Snake</span>
                     </div>
                 </div>
-                
                 <!-- battery Slider -->
                 <div>
                     <label for="battery" class="block font-bold mb-2 flex justify-between"><span>BATTERY LIFE:</span> <span id="battery-label">Lasts for Days</span></label>
@@ -192,21 +64,18 @@
                     </div>
                 </div>
             </div>
-
             <!-- 4G Filter -->
             <div class="mt-6 text-center">
                 <button id="toggle-4g" class="a-button">Exclude Non-4G Phones</button>
             </div>
-
-            <!-- Results Area -->
+            <!-- results Area -->
             <div id="results" class="mt-8 border-t-2 border-dashed border-black pt-6">
                 <h3 class="text-xl font-bold uppercase mb-4">Your Match:</h3>
                 <div id="results-container" class="space-y-6">
                 </div>
             </div>
         </section>
-
-        <!-- Contact Section -->
+        <!-- contact Section -->
         <section id="contact" class="zine-box" style="transform: rotate(-1.5deg);">
              <h2 class="text-2xl font-bold uppercase mb-4"><span class="highlight-tape" style="transform: rotate(-2deg); background-color: #ff99cc;">Make Contact</span></h2>
              <p class="mb-6">Got something to say? A phone to recommend? Send a signal through the noise. We're listening. Don't expect a reply in 5 seconds.</p>
@@ -226,358 +95,12 @@
                 <button type="submit" class="a-button">Send The Signal</button>
              </form>
         </section>
-
-        <!-- Footer -->
+        <!-- footer -->
         <footer class="text-center mt-12 mb-4">
             <p>2025. No Rights Reserved.</p>
             <p>Smash your smartphone. Read a book.</p>
         </footer>
-
     </div>
-
-    <script>
-        // --- Da Dumbphone Database ---
-        // a simple array of phone objects. might need to be turned into JSON later.
-        // properties are scored 1-10.
-        const phones = [
-            {
-                name: 'Nokia 3310 (2017)',
-                description: 'The legend is back. Nearly indestructible and the battery lasts forever. It has Snake. Beware for fakes!',
-                durability: 9,
-                features: 4,
-                battery: 9,
-                style: 8,
-                has4g: false,
-                software: 'S30+',
-            },
-            {
-                name: 'Light Phone II',
-                description: 'The ultimate minimalist phone. E-ink screen, calls, texts, and optional tools like a calculator or hotspot. No social media, no browser.',
-                durability: 4,
-                features: 2,
-                battery: 3,
-                style: 9,
-                has4g: true,
-                software: 'LightOS'
-            },
-            {
-                name: 'Punkt MP02',
-                description: 'A premium, security-focused feature phone. Striking design, great tactile buttons, and basic tools. For the digital minimalist who values privacy.',
-                durability: 6,
-                features: 3,
-                battery: 5,
-                style: 10,
-                has4g: true,
-                software: 'Apostrophy OS'
-            },
-            {
-                name: 'Cat S22 Flip',
-                description: 'An Android-based flip phone built for warzones. It\'s waterproof, drop-proof, and you can run a few essential apps if you absolutely must. A good transition device.',
-                durability: 10,
-                features: 7,
-                battery: 6,
-                style: 2,
-                has4g: true,
-                software: 'Android Go'
-            },
-            {
-                name: 'Kyocera DuraXV Extreme',
-                description: 'Another rugged beast. This flip phone is for people who break things. Loud speakers, tactile buttons, and built to military standards.',
-                durability: 10,
-                features: 5,
-                battery: 7,
-                style: 1,
-                has4g: true,
-                software: 'Proprietary OS'
-            },
-             {
-                name: 'The Boring Phone',
-                description: 'A collaboration for maximum disconnection. It does the basics flawlessly and nothing more. A true statement piece for the anti-smartphone crowd.',
-                durability: 7,
-                features: 1,
-                battery: 8,
-                style: 7,
-                has4g: true,
-                software: 'S30+'
-            },
-            {
-                name: 'Nokia 1100 (Classic)',
-                description: 'The original brick. Does nothing but calls, texts, and play Snake. No internet, no distractions. A true relic for the purist.',
-                durability: 10,
-                features: 1,
-                battery: 10,
-                style: 6,
-                has4g: false,
-                software: 'Nokia OS'
-            },
-            {
-                name: 'Alcatel Go Flip 3',
-                description: 'A budget-friendly flip phone with 4G, a basic camera, and Google Assistant. For those who want a simple phone without breaking the bank.',
-                durability: 5,
-                features: 6,
-                battery: 5,
-                style: 4,
-                has4g: true,
-                software: 'KaiOS'
-            },
-            {
-                name: 'Nokia 235 (2025)',
-                description: 'A modern take on the classic candybar. 4G capable, with a simple camera but AAC support only. Perfect for those who want a straightforward experience. Larger screen than the 225',
-                durability: 6,
-                features: 5,
-                battery: 6,
-                style: 5,
-                has4g: true,
-                software: 'S30+'
-            },
-            {
-                name: 'Nokia 225 (2024)',
-                description: 'A refreshed version of the classic candybar. 4G capable, with a simple camera but no MP3 player. Perfect for those who want a straightforward experience. Looks like the 235 but smaller screen. Different than the 2020 model, which is faked often.',
-                durability: 6,
-                features: 5,
-                battery: 6,
-                style: 5,
-                has4g: true,
-                software: 'S30+'
-            },
-            {
-                name: 'Nokia 215 (2024)',
-                description: 'A basic feature phone with 4G, but no camera. Great for those who want a no-frills phone for calls and texts only. The 2024 model has a slightly larger screen than the 2019 version.',
-                durability: 6,
-                features: 3,
-                battery: 6,
-                style: 5,
-                has4g: true,
-                software: 'S30+'
-            },
-            {
-                name: 'Nokia 105 (2023)',
-                description: 'The most basic phone in Nokia\'s lineup. 2G only, no camera, no frills. Perfect for those who want a phone that just works for calls and texts.',
-                durability: 5,
-                features: 1,
-                battery: 7,
-                style: 4,
-                has4g: false,
-                software: 'Nokia OS'
-            },
-            {
-                name: 'Sonim XP3',
-                description: 'An ultra-rugged flip phone built for extreme conditions. Military-grade durability, loud speakers, and a long-lasting battery. For those who need a phone that can take a beating.',
-                durability: 10,
-                features: 4,
-                battery: 8,
-                style: 2,
-                has4g: true,
-                software: 'Proprietary OS'
-            },
-            {
-                name: 'CAT B35',
-                description: 'A rugged feature phone with 4G, a basic camera, and Google Assistant. Built to withstand tough environments while providing essential connectivity.',
-                durability: 10,
-                features: 6,
-                battery: 7,
-                style: 3,
-                has4g: true,
-                software: 'KaiOS'
-            },
-            {
-                name: 'Doro 7030',
-                description: 'A user-friendly flip phone designed for seniors. Large buttons, a simple interface, and essential features like a camera and emergency button.',
-                durability: 5,
-                features: 5,
-                battery: 6,
-                style: 4,
-                has4g: true,
-                software: 'KaiOS'
-            },
-            {
-                name: 'Nokia 6300 4G',
-                description: 'A modern classic. A candybar phone with 4G, a simple camera, and Google Assistant. For those who want a straightforward experience with a touch of nostalgia.',
-                durability: 6,
-                features: 6,
-                battery: 6,
-                style: 6,
-                has4g: true,
-                software: 'KaiOS'
-            },
-            {
-                name: 'Nokia 800 Tough',
-                description: 'A rugged candybar phone built to withstand harsh conditions. 4G capable, with a basic camera and long battery life. For those who need a durable phone for outdoor adventures.',
-                durability: 10,
-                features: 5,
-                battery: 8,
-                style: 3,
-                has4g: true,
-                software: 'KaiOS'
-            },
-            {
-                name: 'Nokia 2720 Flip',
-                description: 'A modern flip phone with 4G, a simple camera, and Google Assistant. Combines nostalgia with essential features for a straightforward experience.',
-                durability: 6,
-                features: 6,
-                battery: 6,
-                style: 5,
-                has4g: true,
-                software: 'KaiOS'
-            },
-            {
-                name: 'Nokia 8110 4G',
-                description: 'The iconic "banana phone" is back. A slider phone with 4G, a simple camera, and Google Assistant. For those who want a unique look with essential features. Keypad is kind of shoddy. Be wary of fakes.',
-                durability: 5,
-                features: 6,
-                battery: 5,
-                style: 8,
-                has4g: true,
-                software: 'KaiOS'
-            },
-            {
-                name: 'HMD Barbie Phone',
-                description: 'A fun, pink feature phone with 4G, a simple camera, and basic apps. The specs and operating system vary by region. KaiOS in the US, standard S30+ elsewhere.',
-                durability: 4,
-                features: 5,
-                battery: 5,
-                style: 7,
-                has4g: true,
-                software: 'KaiOS/S30+'
-            },
-            {
-                name: 'Nokia 3210 (2024)',
-                description: 'A reimagining of the classic 3210. A candybar phone with 4G, a simple camera, awesome looks, and Snake. A true relic for the purist.',
-                durability: 7,
-                features: 4,
-                battery: 7,
-                style: 9,
-                has4g: true,
-                software: 'S30+'
-            },
-            {
-                name: 'Nokia 8000 4G',
-                description: 'A stylish candybar phone with 4G, a simple camera, and Google Assistant. For those who want a straightforward experience with a touch of elegance.',
-                durability: 6,
-                features: 6,
-                battery: 6,
-                style: 8,
-                has4g: true,
-                software: 'KaiOS'
-            }
-        ];
-
-        // --- DOM elements ---
-        const sliders = {
-            durability: document.getElementById('durability'),
-            features: document.getElementById('features'),
-            battery: document.getElementById('battery'),
-            style: document.getElementById('style'),
-        };
-
-        const labels = {
-            durability: document.getElementById('durability-label'),
-            features: document.getElementById('features-label'),
-            battery: document.getElementById('battery-label'),
-            style: document.getElementById('style-label'),
-        };
-
-        const resultsContainer = document.getElementById('results-container');
-        const toggle4gButton = document.getElementById('toggle-4g');
-        
-        let filter4G = false;
-
-        const labelText = {
-            durability: ['Pocket Lint', 'Careful', 'Sturdy', 'Survives a drop', 'Brick-like', 'Indestructible'],
-            features: ['Calls/Texts ONLY', 'The Basics', 'A little more', 'Enjoy some beats', 'Snap some pics', 'Has Snake'],
-            style: ['Ugly Brick', 'Functional', 'Utilitarian', 'Discrete', 'Retro Cool', 'Designer Piece'],
-            battery: ['Charge Daily', 'A Few Days', 'Lasts for Days', 'A Week+', 'Charge Monthly', 'Forget the Charger'],
-        };
-        
-        // --- core Logic ---
-        
-        function updateSliderLabel(sliderId, value) {
-            const index = Math.min(Math.floor((value - 1) / 2), labelText[sliderId].length - 1);
-            labels[sliderId].textContent = labelText[sliderId][index];
-        }
-
-        function findBestMatches() {
-            const preferences = {
-                durability: parseInt(sliders.durability.value, 10),
-                features: parseInt(sliders.features.value, 10),
-                battery: parseInt(sliders.battery.value, 10),
-                style: parseInt(sliders.style.value, 10),
-            };
-
-            let candidatePhones = phones;
-
-            if (filter4G) {
-                candidatePhones = phones.filter(phone => phone.has4g);
-                toggle4gButton.classList.add('active');
-            } else {
-                toggle4gButton.classList.remove('active');
-            }
-
-            const scoredPhones = candidatePhones.map(phone => {
-                // Calculate a "distance" score. Lower is better.
-                const score = 
-                    Math.abs(phone.durability - preferences.durability) +
-                    Math.abs(phone.features - preferences.features) +
-                    Math.abs(phone.battery - preferences.battery) +
-                    Math.abs(phone.style - preferences.style);
-                
-                return { ...phone, score };
-            });
-
-            // sort phones by score, ascending
-            scoredPhones.sort((a, b) => a.score - b.score);
-            displayResults(scoredPhones.slice(0, 6)); // display top 6 matches
-        }
-        
-        function displayResults(matches) {
-            resultsContainer.innerHTML = ''; // clear
-
-            if (matches.length === 0) {
-                resultsContainer.innerHTML = '<p>No clear match. Adjust your needs and try again.</p>';
-                return;
-            }
-
-            matches.forEach(phone => {
-                const phoneDiv = document.createElement('div');
-                phoneDiv.className = 'p-4 border-2 border-black bg-white';
-
-                // generate image filename from phone name for pics
-                const imageName = phone.name.replace(/[^a-zA-Z0-9]/g, '_') + '.jpg';
-                const imagePath = `images/${imageName}`;
-
-                phoneDiv.innerHTML = `
-                    <div class="flex flex-col sm:flex-row gap-4">
-                        <img src="${imagePath}" alt="${phone.name}" class="drawing-filter w-32 h-32 object-contain self-center sm:self-start bg-gray-100" onerror="this.style.display='none'">
-                        <div>
-                            <h4 class="text-xl font-bold">${phone.name}</h4>
-                            <p>${phone.description}</p>
-                            <p class="text-sm mt-2 font-bold">OS: <span class="font-normal">${phone.software}</span> | 4G Capable: <span class="font-normal">${phone.has4g ? 'Yes' : 'No'}</span></p>
-                        </div>
-                    </div>
-                `;
-                resultsContainer.appendChild(phoneDiv);
-            });
-        }
-
-        // --- event Listeners ---
-        Object.keys(sliders).forEach(key => {
-            sliders[key].addEventListener('input', () => {
-                updateSliderLabel(key, sliders[key].value);
-                findBestMatches();
-            });
-        });
-
-        toggle4gButton.addEventListener('click', () => {
-            filter4G = !filter4G; // toggle the filter state
-            findBestMatches();
-        });
-
-        // --- initial Load ---
-        // run once on page load to populate the initial results
-        findBestMatches();
-        Object.keys(sliders).forEach(key => updateSliderLabel(key, sliders[key].value));
-
-    </script>
 </body>
 </html>
 
