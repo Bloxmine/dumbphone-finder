@@ -135,3 +135,11 @@ input[type="range"]::-moz-range-thumb {
     border-color: var(--color-accent);
     box-shadow: 2px 2px 0px var(--color-shadow);
 }
+
+/* if on mobile, the tilt effect is disabled */
+@media (max-width: 640px) {
+  #finder,
+  #contact {
+    transform: none !important;
+  }
+}
