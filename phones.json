@@ -2,551 +2,320 @@
     {
         "model": "Nokia 150 Music phone",
         "link": "nokia_150_music-13688.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-150-music-2025.jpg",
         "announced": "Mar 2025",
         "features": {
             "display": "2.4&Prime;",
-            "battery": "2500",
-            "storage": "8",
-            "ram": "00"
+            "battery": "2500 mAh",
+            "storage": "8 MB"
         }
     },
     {
         "model": "Nokia 130 Music phone",
         "link": "nokia_130_music-13686.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-130-music-2025.jpg",
         "announced": "Mar 2025",
         "features": {
             "display": "2.4&Prime;",
-            "battery": "2500",
-            "storage": "8",
-            "ram": "00"
+            "battery": "2500 mAh",
+            "storage": "8 MB"
         }
     },
     {
         "model": "Nokia 110 4G 2nd Edition phone",
         "link": "nokia_110_4g_2nd_edition-13584.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-110-4g-2nd-edition.jpg",
         "announced": "Dec 2024",
         "features": {
             "display": "1.8&Prime;",
-            "battery": "1450",
-            "storage": "48",
-            "ram": "00"
+            "battery": "1450 mAh",
+            "storage": "48 MB"
         }
     },
     {
         "model": "Nokia 105 4G 2nd Edition phone",
         "link": "nokia_105_4g_2nd_edition-13583.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-105-4g-2nd-edition.jpg",
         "announced": "Dec 2024",
         "features": {
             "display": "1.8&Prime;",
-            "battery": "1450",
-            "storage": "48",
-            "ram": "00"
+            "battery": "1450 mAh",
+            "storage": "48 MB"
         }
     },
     {
         "model": "Nokia 108 4G (2024) phone",
         "link": "nokia_108_4g_(2024)-13482.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-108-4g-2024.jpg",
         "announced": "Oct 2024",
         "features": {
             "display": "2.0&Prime;",
             "battery": "00",
-            "storage": "00",
-            "ram": "00"
+            "storage": "00"
         }
     },
     {
         "model": "Nokia 110 4G (2024) phone",
         "link": "nokia_110_4g_(2024)-13471.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-110-4g-2024.jpg",
         "announced": "Oct 2024",
         "features": {
             "display": "2.0&Prime;",
-            "battery": "1000",
-            "storage": "64",
-            "ram": "00"
+            "battery": "1000 mAh",
+            "storage": "64 MB"
         }
     },
     {
         "model": "Nokia 105 (2024) smartphone",
         "link": "nokia_105_(2024)-13188.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-105-2024.jpg",
         "announced": "Jul 2024",
         "features": {
             "display": "2.0&Prime;",
-            "battery": "1000",
-            "storage": "4",
-            "ram": "00"
+            "battery": "1000 mAh",
+            "storage": "4 MB"
         }
     },
     {
         "model": "Nokia 220 4G (2024) phone",
         "link": "nokia_220_4g_(2024)-13167.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-220-4g-2024-new.jpg",
         "announced": "Jun 2024",
         "features": {
             "display": "2.8&Prime;",
-            "battery": "1450",
-            "storage": "128",
-            "ram": "00"
+            "battery": "1450 mAh",
+            "storage": "128 MB"
         }
     },
     {
         "model": "Nokia 3210 phone",
         "link": "nokia_3210-12990.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-3210.jpg",
         "announced": "May 2024",
         "features": {
             "display": "2.4&Prime;",
-            "battery": "1450",
-            "storage": "128",
-            "ram": "00"
+            "battery": "1450 mAh",
+            "storage": "128 MB"
         }
     },
     {
         "model": "Nokia 235 4G (2024) phone",
         "link": "nokia_235_4g_(2024)-12967.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-235-4g-2024.jpg",
         "announced": "Apr 2024",
         "features": {
             "display": "2.8&Prime;",
-            "battery": "1450",
-            "storage": "128",
-            "ram": "00"
+            "battery": "1450 mAh",
+            "storage": "128 MB"
         }
     },
     {
         "model": "Nokia 225 4G (2024) phone",
         "link": "nokia_225_4g_(2024)-12968.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-225-4g-2024.jpg",
         "announced": "Apr 2024",
         "features": {
             "display": "2.4&Prime;",
-            "battery": "1450",
-            "storage": "128",
-            "ram": "00"
+            "battery": "1450 mAh",
+            "storage": "128 MB"
         }
     },
     {
         "model": "Nokia 215 4G (2024) phone",
         "link": "nokia_215_4g_(2024)-12969.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-215-4g-2024.jpg",
         "announced": "Apr 2024",
         "features": {
             "display": "2.8&Prime;",
-            "battery": "1450",
-            "storage": "128",
-            "ram": "00"
+            "battery": "1450 mAh",
+            "storage": "128 MB"
         }
     },
     {
         "model": "Nokia 6310 (2024) phone",
         "link": "nokia_6310_(2024)-12926.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-6310-2024-new.jpg",
         "announced": "Apr 2024",
         "features": {
             "display": "2.8&Prime;",
-            "battery": "1450",
-            "storage": "16",
-            "ram": "00"
+            "battery": "1450 mAh",
+            "storage": "16 MB"
         }
     },
     {
         "model": "Nokia 5310 (2024) phone",
         "link": "nokia_5310_(2024)-12927.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-5310-2024.jpg",
         "announced": "Apr 2024",
         "features": {
             "display": "2.8&Prime;",
-            "battery": "1450",
-            "storage": "16",
-            "ram": "00"
+            "battery": "1450 mAh",
+            "storage": "16 MB"
         }
     },
     {
         "model": "Nokia 230 (2024) phone",
         "link": "nokia_230_(2024)-12928.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-230-2024.jpg",
         "announced": "Apr 2024",
         "features": {
             "display": "2.8&Prime;",
-            "battery": "1450",
-            "storage": "16",
-            "ram": "00"
-        }
-    },
-    {
-        "model": "Nokia C210 Android smartphone",
-        "link": "nokia_c210-12472.php",
-        "announced": "Aug 2023",
-        "features": {
-            "display": "6.3&Prime;",
-            "battery": "3000",
-            "storage": "32",
-            "ram": "3"
-        }
-    },
-    {
-        "model": "Nokia G310 Android smartphone",
-        "link": "nokia_g310-12471.php",
-        "announced": "Aug 2023",
-        "features": {
-            "display": "6.56&Prime;",
-            "battery": "5000",
-            "storage": "128",
-            "ram": "4"
+            "battery": "1450 mAh",
+            "storage": "16 MB"
         }
     },
     {
         "model": "Nokia 150 (2023) phone",
         "link": "nokia_150_(2023)-12465.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-150-2023.jpg",
         "announced": "Aug 2023",
         "features": {
             "display": "2.4&Prime;",
-            "battery": "1450",
-            "storage": "4",
-            "ram": "00"
+            "battery": "1450 mAh",
+            "storage": "4 MB"
         }
     },
     {
         "model": "Nokia 130 (2023) phone",
         "link": "nokia_130_(2023)-12464.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-130-music.jpg",
         "announced": "Aug 2023",
         "features": {
             "display": "2.4&Prime;",
-            "battery": "1450",
-            "storage": "4",
-            "ram": "00"
-        }
-    },
-    {
-        "model": "Nokia G42 Android smartphone",
-        "link": "nokia_g42-12381.php",
-        "announced": "Jun 2023",
-        "features": {
-            "display": "6.56&Prime;",
-            "battery": "5000",
-            "storage": "256",
-            "ram": "8"
-        }
-    },
-    {
-        "model": "Nokia C300 Android smartphone",
-        "link": "nokia_c300-12322.php",
-        "announced": "Jun 2023",
-        "features": {
-            "display": "6.52&Prime;",
-            "battery": "4000",
-            "storage": "32",
-            "ram": "3"
-        }
-    },
-    {
-        "model": "Nokia C110 Android smartphone",
-        "link": "nokia_c110-12321.php",
-        "announced": "Jun 2023",
-        "features": {
-            "display": "6.3&Prime;",
-            "battery": "3000",
-            "storage": "32",
-            "ram": "3"
+            "battery": "1450 mAh",
+            "storage": "4 MB"
         }
     },
     {
         "model": "Nokia 110 4G (2023) phone",
         "link": "nokia_110_4g_(2023)-12285.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-110-4g-2023.jpg",
         "announced": "May 2023",
         "features": {
             "display": "1.8&Prime;",
             "battery": "00",
-            "storage": "00",
-            "ram": "00"
+            "storage": "00"
         }
     },
     {
         "model": "Nokia 110 (2023) phone",
         "link": "nokia_110_(2023)-12284.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-110-2023.jpg",
         "announced": "May 2023",
         "features": {
             "display": "1.8&Prime;",
             "battery": "00",
-            "storage": "00",
-            "ram": "00"
+            "storage": "00"
         }
     },
     {
         "model": "Nokia 106 4G (2023) phone",
         "link": "nokia_106_4g_(2023)-12286.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-105-4g-2023.jpg",
         "announced": "May 2023",
         "features": {
             "display": "1.8&Prime;",
             "battery": "00",
-            "storage": "00",
-            "ram": "00"
+            "storage": "00"
         }
     },
     {
         "model": "Nokia 106 (2023) phone",
         "link": "nokia_106_(2023)-12283.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-106-2023.jpg",
         "announced": "May 2023",
         "features": {
             "display": "1.8&Prime;",
             "battery": "00",
-            "storage": "00",
-            "ram": "00"
+            "storage": "00"
         }
     },
     {
         "model": "Nokia 105 4G (2023) phone",
         "link": "nokia_105_4g_(2023)-12282.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-105-4g-2023.jpg",
         "announced": "May 2023",
         "features": {
             "display": "1.8&Prime;",
             "battery": "00",
-            "storage": "00",
-            "ram": "00"
+            "storage": "00"
         }
     },
     {
         "model": "Nokia 105 (2023) phone",
         "link": "nokia_105_(2023)-12281.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-105-2023.jpg",
         "announced": "May 2023",
         "features": {
             "display": "1.8&Prime;",
             "battery": "00",
-            "storage": "00",
-            "ram": "00"
-        }
-    },
-    {
-        "model": "Nokia XR21 Android smartphone",
-        "link": "nokia_xr21-12244.php",
-        "announced": "May 2023",
-        "features": {
-            "display": "6.49&Prime;",
-            "battery": "4800",
-            "storage": "128",
-            "ram": "6"
-        }
-    },
-    {
-        "model": "Nokia C12 Plus Android smartphone",
-        "link": "nokia_c12_plus-12210.php",
-        "announced": "Apr 2023",
-        "features": {
-            "display": "6.3&Prime;",
-            "battery": "4000",
-            "storage": "32",
-            "ram": "00"
-        }
-    },
-    {
-        "model": "Nokia C12 Pro Android smartphone",
-        "link": "nokia_c12_pro-12184.php",
-        "announced": "Mar 2023",
-        "features": {
-            "display": "6.3&Prime;",
-            "battery": "4000",
-            "storage": "64",
-            "ram": "4"
-        }
-    },
-    {
-        "model": "Nokia C32 Android smartphone",
-        "link": "nokia_c32-12139.php",
-        "announced": "Feb 2023",
-        "features": {
-            "display": "6.5&Prime;",
-            "battery": "5000",
-            "storage": "128",
-            "ram": "6"
-        }
-    },
-    {
-        "model": "Nokia C22 Android smartphone",
-        "link": "nokia_c22-12138.php",
-        "announced": "Feb 2023",
-        "features": {
-            "display": "6.5&Prime;",
-            "battery": "5000",
-            "storage": "128",
-            "ram": "4"
-        }
-    },
-    {
-        "model": "Nokia G22 Android smartphone",
-        "link": "nokia_g22-12137.php",
-        "announced": "Feb 2023",
-        "features": {
-            "display": "6.5&Prime;",
-            "battery": "5050",
-            "storage": "256",
-            "ram": "6"
-        }
-    },
-    {
-        "model": "Nokia C02 Android smartphone",
-        "link": "nokia_c02-12136.php",
-        "announced": "Feb 2023",
-        "features": {
-            "display": "5.45&Prime;",
-            "battery": "3000",
-            "storage": "32",
-            "ram": "00"
-        }
-    },
-    {
-        "model": "Nokia C12 Android smartphone",
-        "link": "nokia_c12-12085.php",
-        "announced": "Jan 2023",
-        "features": {
-            "display": "6.3&Prime;",
-            "battery": "3000",
-            "storage": "64",
-            "ram": "3"
+            "storage": "00"
         }
     },
     {
         "model": "Nokia 2780 Flip smartphone",
         "link": "nokia_2780_flip-11973.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-2780-flip.jpg",
         "announced": "Nov 2022",
         "features": {
             "display": "2.7&Prime;",
-            "battery": "1450",
-            "storage": "4",
-            "ram": "00"
-        }
-    },
-    {
-        "model": "Nokia X30 Android smartphone",
-        "link": "nokia_x30-11831.php",
-        "announced": "Sep 2022",
-        "features": {
-            "display": "6.43&Prime;",
-            "battery": "4200",
-            "storage": "256",
-            "ram": "8"
-        }
-    },
-    {
-        "model": "Nokia G100 Android smartphone",
-        "link": "nokia_g100-12373.php",
-        "announced": "Sep 2022",
-        "features": {
-            "display": "6.52&Prime;",
-            "battery": "5000",
-            "storage": "128",
-            "ram": "00"
-        }
-    },
-    {
-        "model": "Nokia G60 Android smartphone",
-        "link": "nokia_g60-11826.php",
-        "announced": "Sep 2022",
-        "features": {
-            "display": "6.58&Prime;",
-            "battery": "4500",
-            "storage": "128",
-            "ram": "6"
-        }
-    },
-    {
-        "model": "Nokia C31 Android smartphone",
-        "link": "nokia_c31-11825.php",
-        "announced": "Sep 2022",
-        "features": {
-            "display": "6.75&Prime;",
-            "battery": "5050",
-            "storage": "128",
-            "ram": "00"
-        }
-    },
-    {
-        "model": "Nokia T21 Android tablet",
-        "link": "nokia_t21-11823.php",
-        "announced": "Sep 2022",
-        "features": {
-            "display": "10.4&Prime;",
-            "battery": "8200",
-            "storage": "128",
-            "ram": "4"
-        }
-    },
-    {
-        "model": "Nokia G400 Android smartphone",
-        "link": "nokia_g400-11818.php",
-        "announced": "Jan 2022",
-        "features": {
-            "display": "6.58&Prime;",
-            "battery": "5000",
-            "storage": "64",
-            "ram": "4"
+            "battery": "1450 mAh",
+            "storage": "4 GB"
         }
     },
     {
         "model": "Nokia 110 (2022) phone",
         "link": "nokia_110_(2022)-11741.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-110-2022.jpg",
         "announced": "Aug 2022",
         "features": {
             "display": "1.77&Prime;",
-            "battery": "1000",
-            "storage": "32",
-            "ram": "00"
+            "battery": "1000 mAh",
+            "storage": "32 MB"
         }
     },
     {
         "model": "Nokia 8210 4G phone",
         "link": "nokia_8210_4g-11666.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-8210-4g.jpg",
         "announced": "Jul 2022",
         "features": {
             "display": "2.8&Prime;",
-            "battery": "1450",
-            "storage": "128",
-            "ram": "00"
+            "battery": "1450 mAh",
+            "storage": "128 MB"
         }
     },
     {
         "model": "Nokia 5710 XpressAudio phone",
         "link": "nokia_5710_xpressaudio-11667.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-5710-xpressaudio.jpg",
         "announced": "Jul 2022",
         "features": {
             "display": "2.4&Prime;",
-            "battery": "1450",
-            "storage": "128",
-            "ram": "00"
+            "battery": "1450 mAh",
+            "storage": "128 MB"
         }
     },
     {
         "model": "Nokia 2760 Flip smartphone",
         "link": "nokia_2760_flip-11670.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-2660-flip.jpg",
         "announced": "Mar 2022",
         "features": {
             "display": "2.8&Prime;",
-            "battery": "1450",
-            "storage": "4",
-            "ram": "00"
+            "battery": "1450 mAh",
+            "storage": "4 GB"
         }
     },
     {
         "model": "Nokia 2660 Flip phone",
         "link": "nokia_2660_flip-11668.php",
+        "image": "https:\/\/fdn2.gsmarena.com\/vv\/bigpic\/nokia-2660-flip.jpg",
         "announced": "Jul 2022",
         "features": {
             "display": "2.8&Prime;",
-            "battery": "1450",
-            "storage": "128",
-            "ram": "00"
-        }
-    },
-    {
-        "model": "Nokia T10 Android tablet",
-        "link": "nokia_t10-11669.php",
-        "announced": "Jul 2022",
-        "features": {
-            "display": "8.0&Prime;",
-            "battery": "5250",
-            "storage": "64",
-            "ram": "00"
-        }
-    },
-    {
-        "model": "Nokia G11 Plus Android smartphone",
-        "link": "nokia_g11_plus-11644.php",
-        "announced": "Jun 2022",
-        "features": {
-            "display": "6.52&Prime;",
-            "battery": "5000",
-            "storage": "128",
-            "ram": "00"
+            "battery": "1450 mAh",
+            "storage": "128 MB"
         }
     }
 ]

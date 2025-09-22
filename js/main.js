@@ -334,6 +334,46 @@ toggle4gButton.addEventListener('click', () => {
     findBestMatches();
 });
 
+// --- List Phones from Database Button ---
+const listDbPhonesButton = document.getElementById('list-db-phones');
+if (listDbPhonesButton) {
+    listDbPhonesButton.addEventListener('click', () => {
+        fetch('phones.json')
+            .then(response => response.json())
+            .then(dbPhones => {
+                // Display all phones from the database
+                displayDbPhones(dbPhones);
+            })
+            .catch(() => {
+                resultsContainer.innerHTML = '<p>Could not load database phones.</p>';
+            });
+    });
+}
+
+function displayDbPhones(dbPhones) {
+    resultsContainer.innerHTML = '';
+    if (!dbPhones || dbPhones.length === 0) {
+        resultsContainer.innerHTML = '<p>No phones found in the database.</p>';
+        return;
+    }
+    dbPhones.forEach(phone => {
+        const phoneDiv = document.createElement('div');
+        phoneDiv.className = 'p-4 border-2 border-black bg-white';
+        phoneDiv.innerHTML = `
+            <div class="flex flex-col sm:flex-row gap-4">
+                <img src="${phone.image}" alt="${phone.model}" class="drawing-filter w-32 h-32 object-contain self-center sm:self-start bg-gray-100">
+                <div>
+                    <h4 class="text-xl font-bold">${phone.model}</h4>
+                    <p class="text-sm mt-2 font-bold">Announced: <span class="font-normal">${phone.announced || 'Unknown'}</span></p>
+                    <p class="text-sm">Display: <span class="font-normal">${phone.features.display}</span> | Battery: <span class="font-normal">${phone.features.battery}</span> | Storage: <span class="font-normal">${phone.features.storage}</span></p>
+                    <a href="https://www.gsmarena.com/${phone.link}" target="_blank" class="text-blue-600 underline">View on GSMArena</a>
+                </div>
+            </div>
+        `;
+        resultsContainer.appendChild(phoneDiv);
+    });
+}
+
 // --- initial Load ---
 // run once on page load to populate the initial results
 findBestMatches();

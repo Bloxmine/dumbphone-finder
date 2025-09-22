@@ -52,6 +52,7 @@ if ($makersDiv) {
         if ($anchor && $image) {
             $link = $anchor->href;
             $titleAttribute = $image->title;
+            $imgSrc = $image->src;
 
             // Extract the information from the 'title' attribute
             $parts = explode('. ', $titleAttribute);
@@ -62,37 +63,39 @@ if ($makersDiv) {
             $features = [
                 'display' => '00',
                 'battery' => '00',
-                'storage' => '00',
-                'ram' => '00'
+                'storage' => '00'
             ];
             if (count($parts) > 2) {
                 // Split the features string and convert to a key-value pair array
                 $featuresString = str_replace('Features ', '', $parts[2]);
                 $featureParts = explode(', ', $featuresString);
                 foreach ($featureParts as $featurePart) {
-                    // Use regex to extract value and feature name (support multi-word feature names)
-                    // Examples: "2.4″ display", "2500 mAh battery", "8 MB storage", "8 MB RAM"
-                    if (preg_match('/^(.+?)\s+([a-zA-Z0-9\s]+)$/u', trim($featurePart), $matches)) {
-                        $value = trim($matches[1]);
-                        $featureName = strtolower(trim($matches[2]));
-                        // Map feature name to the required keys
-                        if (strpos($featureName, 'display') !== false) {
-                            $features['display'] = $value;
-                        } elseif (strpos($featureName, 'battery') !== false) {
-                            $features['battery'] = $value;
-                        } elseif (strpos($featureName, 'storage') !== false) {
-                            $features['storage'] = $value;
-                        } elseif (strpos($featureName, 'ram') !== false) {
-                            $features['ram'] = $value;
-                        }
+                    // Split by spaces, last word is the feature type, rest is the value (with unit)
+                    $words = preg_split('/\s+/', trim($featurePart));
+                    if (count($words) < 2) continue;
+                    $featureType = strtolower(array_pop($words));
+                    $value = implode(' ', $words);
+                    // Map feature type to the required keys
+                    if ($featureType === 'display') {
+                        $features['display'] = $value;
+                    } elseif ($featureType === 'battery') {
+                        $features['battery'] = $value;
+                    } elseif ($featureType === 'storage') {
+                        $features['storage'] = $value;
                     }
                 }
+            }
+
+            // Skip entries where the model name contains 'android' (case-insensitive)
+            if (stripos($model, 'android') !== false) {
+                continue;
             }
 
             // Create an object for each item
             $item = [
                 'model' => $model,
                 'link' => $link,
+                'image' => $imgSrc,
                 'announced' => isset($parts[1]) ? str_replace('Announced ', '', $parts[1]) : null,
                 'features' => $features
             ];
